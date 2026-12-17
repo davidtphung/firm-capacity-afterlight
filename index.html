@@ -1,21 +1,92 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#0c1110"><title>Firm Capacity · Afterlight</title><link rel="icon" href="data:,">  <script type="module" crossorigin src="./assets/index-BHBNH4NM.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BDrHYV5s.css">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#0c1110"><meta name="description" content="Saigon, 2039. Play Lan Nguyễn in Firm Capacity — Afterlight, a cyber-noir action RPG."><meta property="og:image" content="https://sere.davidtphung.com/firm-capacity-afterlight/cover/lan.webp"><title>Firm Capacity · Afterlight</title><link rel="icon" href="data:,">  <script type="module" crossorigin src="./assets/index-BKL_oeKr.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D2BUuzQd.css">
 </head>
 <body>
 <main id="app" data-mode="menu">
 <canvas id="world" aria-label="Hẻm 12, Lan’s apartment and switch workshop, September 2039"></canvas>
-<div class="mask"></div>
-<section id="front">
-<header><i class="logo"></i><b>IT’S A GPU WORLD</b><span>01 &nbsp; / &nbsp; SAIGON</span></header>
-<div class="lockup"><div class="kicker">TÂN PHÚ TRUNG &nbsp; / &nbsp; 09.2039</div>
-<h1>FIRM<br>CAPACITY<span>.</span></h1><div class="sub">AFTERLIGHT</div>
-<p>One working transformer. Five circuits.<br>Keep your mother’s pump running until the spare arrives.</p>
-<div class="actions"><button id="home" class="hot" disabled>Preparing light…</button><button id="start" disabled>Enter Hẻm 12</button><button id="after">☾ &nbsp; Night shift</button><button id="film"><i>▶</i> Watch film</button></div></div>
-<footer><span>A story by David T Phung</span><button id="tour">Apartment tour</button><button id="relayFilm">Satellite short</button><button id="locations" disabled>Locations</button><button id="about">Field notes</button><button id="options">Settings</button></footer>
+<section id="front" aria-label="Main menu">
+  <img class="poster" src="./cover/lan.webp" alt="" fetchpriority="high">
+  <div class="shade"></div>
+  <div class="toprail">
+    <div class="wordmark"><svg viewBox="0 0 48 42" aria-hidden="true"><path fill="currentColor" d="M0 11 20 0h9L8 13v15l12 7 12-7v-8l7-4v16L20 42 0 31zM13 16 37 2l7 4-24 14v7l-7-4zm12 5 22-13v7L25 28z"/></svg><span>IT’S A GPU WORLD</span></div>
+    <nav aria-label="Explore">
+      <button aria-current="page" id="overview">Overview</button>
+      <button id="about">Story</button>
+      <button id="cast">Character</button>
+      <button id="films">Films</button>
+    </nav>
+    <div class="quickopts">
+      <button id="fullView" title="Full screen" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+      <button id="options" title="Settings" aria-label="Settings"><svg viewBox="0 0 24 24"><path d="M3 7h7m4 0h7M3 17h10m4 0h4M10 4v6m5 4v6"/><circle cx="10" cy="7" r="2.6"/><circle cx="15" cy="17" r="2.6"/></svg></button>
+    </div>
+  </div>
+  <div class="hero">
+    <div class="super"><i></i>SAIGON <span>/</span> 2039</div>
+    <h1 aria-label="Firm Capacity · Afterlight">
+      <svg class="mast" viewBox="0 0 646 168" role="img" aria-label="Firm Capacity">
+        <defs>
+          <path id="letterC" d="M0 17 17 0H71V19H23V54H71V73H0Z"/>
+          <path id="letterA" fill-rule="evenodd" d="M0 73 23 0H58L81 73H57L54 61H27L24 73ZM32 44H49L41 16Z"/>
+          <path id="letterI" d="M0 0H23V73H0Z"/>
+        </defs>
+        <g fill="currentColor" transform="translate(31 3) skewX(-10)">
+          <g transform="scale(1.14 1.06)">
+           <path d="M0 0H73L67 19H23V30H62L57 47H23V73H0Z"/>
+           <use href="#letterI" x="76"/>
+           <path fill-rule="evenodd" transform="translate(106)" d="M0 0H74V33L60 45 78 73H50L37 50H23V73H0ZM23 18V33H51V18Z"/>
+           <path transform="translate(190)" d="M0 0H31L48 32 65 0H95V73H73V28L50 65H45L22 28V73H0Z"/>
+          </g>
+          <g transform="translate(0 84) scale(1.095 1.06)">
+            <use href="#letterC"/>
+            <use href="#letterA" x="73"/>
+            <path transform="translate(158)" fill-rule="evenodd" d="M0 0H74V38L60 52H23V73H0ZM23 18V34H51V18Z"/>
+            <use href="#letterA" x="226"/>
+            <use href="#letterC" x="311"/>
+            <use href="#letterI" x="388"/>
+            <path transform="translate(417)" d="M0 0H72V19H48V73H24V19H0Z"/>
+            <path transform="translate(491)" d="M0 0H26L42 26 57 0H83L53 47V73H30V47Z"/>
+          </g>
+        </g>
+      </svg>
+      <span class="afterlight" aria-hidden="true"><i></i><b>AFTERLIGHT</b><i></i></span>
+    </h1>
+    <p>One transformer powers the district.<br>As Lan Nguyễn, you decide who stays connected.</p>
+    <div class="playrow">
+      <button id="launch"><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.3q0-1.7 1.5-.9l13 7.7q1.3.9 0 1.8l-13 7.7q-1.5.8-1.5-.9z"/></svg><span>Play game</span></button>
+      <button id="film"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="M10 8.5 16 12l-6 3.5z" fill="currentColor" stroke="none"/></svg>Watch film</button>
+    </div>
+    <div id="preparing" role="status" hidden><span>Connecting to Hẻm 12…</span><i></i><button id="cancel">Cancel</button></div>
+  </div>
+  <div class="bottomrail">
+    <div class="entry">
+      <div class="where"><strong>START LOCATION</strong><button id="worldMenu">All locations <svg viewBox="0 0 20 20"><path d="M5 15 15 5M6 5h9v9"/></svg></button></div>
+      <div class="stations" role="group" aria-label="Choose starting location">
+        <button data-place="start" aria-pressed="true"><img alt="" src="./cover/start.webp"><span>Hẻm 12<small>Alley</small></span></button>
+        <button data-place="home" aria-pressed="false"><img alt="" src="./cover/home.webp"><span>Lan’s home<small>Apartment</small></span></button>
+        <button data-place="after" aria-pressed="false"><img alt="" src="./cover/after.webp"><span>Tầng Số<small>Night shift</small></span></button>
+      </div>
+    </div>
+    <div class="tuner">
+      <button id="cue" aria-label="Play soundtrack" title="Play soundtrack"><svg viewBox="0 0 20 20"><path d="M2 9v3m4-7v10m4-13v16m4-12v8m4-6v4"/></svg></button>
+      <div><small id="songStatus">ORIGINAL SCORE</small><span id="song">Forty Milliseconds</span></div>
+      <button id="nextSong" aria-label="Next track" title="Next track"><svg viewBox="0 0 24 24"><path d="m6 6 9 6-9 6z" fill="currentColor"/><path d="M18 6v12"/></svg></button>
+    </div>
+  </div>
+  <div hidden><button id="start" disabled></button><button id="home" disabled></button><button id="after" disabled></button><button id="locations" disabled></button></div>
 </section>
+<dialog id="screenings" aria-labelledby="filmsTitle">
+ <button class="dismiss" aria-label="Close films">×</button>
+ <div class="brow">AFTERLIGHT &nbsp; / &nbsp; CINEMA</div><h2 id="filmsTitle">Short films</h2>
+ <button id="light"><img src="./cover/last.webp" alt=""><b>Last Light<small>01:00</small></b>▶</button>
+ <button id="tour"><img src="./cover/home.webp" alt=""><b>Upstairs<small>00:28</small></b>▶</button>
+ <button id="relayFilm"><img src="./cover/relay.webp" alt=""><b>Fallback<small>00:32</small></b>▶</button>
+ <p>A cyber-noir action RPG based on <em>Firm Capacity</em> by David T Phung.</p>
+</dialog>
+<dialog id="studio" aria-label="Character studio"></dialog>
+
 <div id="desk" hidden></div><section id="hud" hidden>
-<div id="rec"><i></i> LAN &nbsp; / &nbsp; H-3 <span id="clock"></span></div>
+<div id="rec"><i></i> LAN &nbsp;/&nbsp; H-3 <span id="clock"></span></div>
 <div id="vitals" aria-label="Lan’s condition"></div><div id="sense"><div id="course"></div><span id="district"></span><small id="weatherTag"></small></div><div id="bankStat"></div><div id="brief"><b>ANNEX WALKDOWN</b><span id="todo">Find the chalk roster</span></div>
 <div id="keys"><kbd>WASD</kbd> Walk &nbsp; <kbd>⇧</kbd> Run &nbsp; <kbd>F</kbd> Lamp &nbsp; <kbd>V</kbd> View &nbsp; <kbd>N</kbd> Night &nbsp; <kbd>O</kbd> OS &nbsp; <kbd>M</kbd> Map &nbsp; <kbd>R</kbd> Weather &nbsp; <kbd>B</kbd> Bag &nbsp; <kbd>L</kbd> Radio &nbsp; <kbd>H</kbd> Hide</div>
 <div id="cross"></div>
