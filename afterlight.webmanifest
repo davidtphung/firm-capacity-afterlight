@@ -1,0 +1,24 @@
+{
+  "name": "Firm Capacity · Afterlight",
+  "short_name": "Afterlight",
+  "description": "Lan’s night shift in Hẻm 12, Saigon 2039",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#071216",
+  "background_color": "#071216",
+  "icons": [
+    {
+      "src": "./icon192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}

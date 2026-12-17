@@ -1,6 +1,21 @@
 # Firm Capacity · Afterlight
 [Play in a WebGL 2 browser](https://sere.davidtphung.com/firm-capacity-afterlight/)
 
+## Mạch · Interaction design
+
+[Try the BCI case study](https://sere.davidtphung.com/firm-capacity-afterlight/?lab) or [inspect the nine 3D models](https://sere.davidtphung.com/firm-capacity-afterlight/field-kit.html). The interactive study simulates intent with a pointer, hold or explicit selection. Compare the same three movements with different delay and dwell values. The characters, story technologies and commerce are fictional. There is no biosignal or clinical data.
+
+- Press **M** → **47** → **E** to sit at Terminal 03. The loan band is free. Connect it, then hold over an app to select it. Walking away unplugs the lead.
+- **I** opens equipment. At **41**, Quỳnh sells bands and reclaimed assistive arms. The clinic at **30** and DANCO X counter at **39** offer other routes. Buy or rent an arm and finish the tea task for a one-time bonus.
+- **T** opens Vân’s scripted conversation. At **44**, decide who keeps the appointment record. The radio exclusion is part of the fiction. The service does not shield devices.
+- In **Quiet room → ONLINE**, create a private room. Open another tab on this site in the same browser profile and paste the invite there. Both tabs can opt into Listen live. Opening the microphone sends up to 30 seconds. Leaving drops the in-memory history and stops capture. Voice notes are limited to 20 seconds. Text and audio are encrypted between tabs. Anyone with the invitation can join. This prototype has no remote chat service.
+- Press **L** for the seven-track receiver and switch among headphone, simulated BCI and micro cuff mixes. Stop **36** lets you request a club track.
+- Find Thu and Đức at the bar, **20**. Look either side of the counter at **42** to meet the family. Watch Chổi collect paper in **02**. The solar battery gauges follow the co-op’s charge.
+- On touchscreens drag the left thumbstick past the rim to sprint, drag the world to look and tap the hand to use. A browser with WebGL 2 and adequate memory is required. The home-screen app needs a connection.
+- On a standard-mapped gamepad the sticks move and look. Cross or A jumps, Square or X interacts, Triangle or Y opens equipment, Circle or B crouches or backs out. R2 or RT runs. Use D-pad left for music and right for the computer. Tap the page if your browser requires a gesture for sound.
+
+Soundtrack by David T Phung and NLT143 RESEARCH. Boot contacts combine original synthesis and CC0 recordings credited in [third-party notices](third-party.txt).
+
 ## Nine Floors
 
 [Open the storyboard](https://sere.davidtphung.com/firm-capacity-afterlight/#story/01) to read Lan’s night in fourteen scenes, including three **Coming soon** story previews. Arrow keys move between shots. The timestamps indicate story order. **Enter scene** travels to a playable location. It does not skip the watch or make decisions for Lan.

@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#0c1110"><meta name="description" content="Saigon, 2039. Play Lan Nguyễn in Firm Capacity — Afterlight, a cyber-noir action RPG."><meta property="og:image" content="https://sere.davidtphung.com/firm-capacity-afterlight/cover/lan.webp"><title>Firm Capacity · Afterlight</title><link rel="icon" href="data:,">  <script type="module" crossorigin src="./assets/index-6CnJtG94.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D0usvPxY.css">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#0c1110"><meta name="description" content="Saigon, 2039. Play Lan Nguyễn in Firm Capacity — Afterlight, a cyber-noir action RPG."><meta property="og:image" content="https://sere.davidtphung.com/firm-capacity-afterlight/cover/lan.webp"><title>Firm Capacity · Afterlight</title><link rel="manifest" href="./afterlight.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="icon" href="./icon192.png"><link rel="apple-touch-icon" href="./icon192.png">  <script type="module" crossorigin src="./assets/index-D8KGhxna.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BfA9PSRZ.css">
 </head>
 <body>
 <main id="app" data-mode="menu">
@@ -14,7 +14,7 @@
       <button aria-current="page" id="overview">Overview</button>
       <button id="about">Story</button>
       <button id="cast">Character</button>
-      <button id="films">Films</button>
+      <button id="films">Films</button><button id="labEntry">BCI Lab</button>
     </nav>
     <div class="quickopts">
       <button id="fullView" title="Full screen" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
@@ -87,12 +87,12 @@
 
 <div id="desk" hidden></div><section id="hud" hidden>
 <div id="rec"><i></i> LAN &nbsp;/&nbsp; H-3 <span id="clock"></span></div>
-<div id="vitals" aria-label="Lan’s condition"></div><div id="sense"><div id="course"></div><span id="district"></span><small id="weatherTag"></small></div><div id="bankStat"></div><div id="brief"><b>ANNEX WALKDOWN</b><span id="todo">Find the chalk roster</span></div>
-<div id="keys"><kbd>WASD</kbd> Walk &nbsp; <kbd>⇧</kbd> Run &nbsp; <kbd>F</kbd> Lamp &nbsp; <kbd>V</kbd> View &nbsp; <kbd>N</kbd> Night &nbsp; <kbd>O</kbd> OS &nbsp; <kbd>M</kbd> Map &nbsp; <kbd>R</kbd> Weather &nbsp; <kbd>B</kbd> Bag &nbsp; <kbd>L</kbd> Radio &nbsp; <kbd>H</kbd> Hide</div>
-<div id="cross"></div>
+<div id="vitals" aria-label="Lan’s condition"></div><div id="sense"><div id="heading" aria-hidden="true"><div></div></div><div id="course"></div><span id="district"></span><small id="weatherTag"></small></div><div id="bankStat"></div><div id="brief"><b>ANNEX WALKDOWN</b><span id="todo">Find the chalk roster</span></div>
+<div id="keys"><kbd>WASD</kbd> Walk &nbsp; <kbd>⇧</kbd> Run &nbsp; <kbd>F</kbd> Lamp &nbsp; <kbd>V</kbd> View &nbsp; <kbd>N</kbd> Night &nbsp; <kbd>O</kbd> OS &nbsp; <kbd>M</kbd> Map &nbsp; <kbd>R</kbd> Weather &nbsp; <kbd>B</kbd> Bag &nbsp; <kbd>L</kbd> Music &nbsp; <kbd>I</kbd> BCI &nbsp; <kbd>T</kbd> Chat &nbsp; <kbd>H</kbd> Hide</div>
+<div id="pulse" hidden></div><div id="cross"></div>
 <button id="act" hidden><kbd>E</kbd> <span></span></button>
 <div id="note" hidden aria-live="polite"></div>
-<div id="quick"><button id="camera" aria-label="Switch perspective">1P</button><button id="ec" aria-label="Takeaway bag and electro-compute balance">32 EC</button><button id="fm" aria-label="Radio">FM</button><button id="lock" aria-label="Home security">12B</button><button id="os">OS</button><button id="dark">☾</button><button id="map">Map</button><button id="grid">Grid</button><button id="pause" aria-label="Pause">Ⅱ</button></div>
+<div id="quick"><button id="camera" aria-label="Switch perspective">1P</button><button id="ec" aria-label="Takeaway bag and electro-compute balance">32 EC</button><button id="linkButton" title="BCI interface · I">BCI</button><button id="converse" title="Quiet room · T">Chat</button><button id="fm" aria-label="Radio">Music</button><button id="lock" aria-label="Home security">12B</button><button id="os">OS</button><button id="dark">☾</button><button id="map">Map</button><button id="grid">Grid</button><button id="pause" aria-label="Pause">Ⅱ</button></div>
 <div id="pad"><button data-key="w">▲</button><button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button></div>
 </section>
 <div id="monitor" hidden>

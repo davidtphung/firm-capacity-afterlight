@@ -19,3 +19,16 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+
+# Boot contact recordings
+
+These small layers were cut, filtered, faded and companded to 24 kHz mono. Each contact combines several layers with a synthesized rubber sole, tread shear, floor modes and reflections. No sample is sourced from another game's soundtrack.
+
+* GboxMikeFozzy, [Footsteps](https://opengameart.org/content/footsteps-0) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Six subway contacts, files 01–06.
+* TinyWorlds, [Different steps on wood, stone, leaves, gravel and mud](https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Wood, stone, leaves, gravel and mud from the archive.
+* Peludo, [Water Splash and sand footsteps](https://opengameart.org/content/water-splash-and-sand-footsteps) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The two splash files.
+
+The offline script expects those original files using the published filenames. The generated atlas is included in the game. It works without any third-party service or download at runtime.
+
+* Fantozzi via qubodup, [Fantozzi’s Footsteps](https://opengameart.org/content/fantozzis-footsteps-grasssand-stone) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The six FLAC stone impacts and two sand textures in the original folder layout.
