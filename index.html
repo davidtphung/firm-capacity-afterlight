@@ -1,6 +1,6 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#0c1110"><meta name="description" content="Saigon, 2039. Play Lan Nguyễn in Firm Capacity — Afterlight, a cyber-noir action RPG."><meta property="og:image" content="https://sere.davidtphung.com/firm-capacity-afterlight/cover/lan.webp"><title>Firm Capacity · Afterlight</title><link rel="manifest" href="./afterlight.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="icon" href="./icon192.png"><link rel="apple-touch-icon" href="./icon192.png">  <script type="module" crossorigin src="./assets/index-CiDBRBrF.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DjEb1hAQ.css">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#0c1110"><meta name="description" content="Saigon, 2039. Play Lan Nguyễn in Firm Capacity — Afterlight, a cyber-noir action RPG."><meta property="og:image" content="https://sere.davidtphung.com/firm-capacity-afterlight/cover/lan.webp"><title>Firm Capacity · Afterlight</title><link rel="manifest" href="./afterlight.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="icon" href="./icon192.png"><link rel="apple-touch-icon" href="./icon192.png">  <script type="module" crossorigin src="./assets/index-CWeASeqk.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CZKCFcJw.css">
 </head>
 <body>
 <main id="app" data-mode="menu">
@@ -56,7 +56,11 @@
       <button id="launch"><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.3q0-1.7 1.5-.9l13 7.7q1.3.9 0 1.8l-13 7.7q-1.5.8-1.5-.9z"/></svg><span>Play game</span></button>
       <button id="film"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="M10 8.5 16 12l-6 3.5z" fill="currentColor" stroke="none"/></svg>Watch film</button>
     </div>
-    <div id="preparing" role="status" hidden><span>Connecting to Hẻm 12…</span><i></i><button id="cancel">Cancel</button></div>
+    <div id="preparing" hidden>
+      <div role="status"><span id="phase">Connecting to Hẻm 12</span><span id="tasks">0 / 10</span>
+      <progress id="work" value="0" max="10" aria-label="Completed loading steps"></progress></div>
+      <button id="cancel">Cancel</button>
+    </div>
   </div>
   <div class="bottomrail">
     <div class="entry">
