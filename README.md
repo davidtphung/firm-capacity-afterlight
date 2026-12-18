@@ -1,5 +1,11 @@
-# Firm Capacity · Afterlight
+# Afterlight
 [Play in a WebGL 2 browser](https://sere.davidtphung.com/firm-capacity-afterlight/)
+
+[Read the pitch and four-minute trailer script](https://sere.davidtphung.com/firm-capacity-afterlight/script.html) · [Enter the Kowloon Maze](https://sere.davidtphung.com/firm-capacity-afterlight/?maze)
+
+**Saigon, 2088.** Lan has one transformer left and a spare coming upriver. The first line she’s ordered to cut carries her mother’s voice. The A and I in Afterlight also stand for Afterlight Inference, the neighborhood’s local voice network.
+
+**M → 48** takes you to Hẻm Cửu Long, the western alleys of Hẻm Mái. From the punk room at 43, walk south and turn west at the green sign. From the hostel at 44, follow the bunks north. Open the alley map in Locations. Use E or the hand control at all three relays in any order to keep Mai on the line. Her pump still needs A. Progress lasts for this session.
 
 ## Mạch · Interaction design
 
@@ -18,7 +24,7 @@ Soundtrack by David T Phung and NLT143 RESEARCH. Boot contacts combine original 
 
 ## Nine Floors
 
-[Open the storyboard](https://sere.davidtphung.com/firm-capacity-afterlight/#story/01) to read Lan’s night in fourteen scenes, including three **Coming soon** story previews. Arrow keys move between shots. The timestamps indicate story order. **Enter scene** travels to a playable location. It does not skip the watch or make decisions for Lan.
+[Open the storyboard](https://sere.davidtphung.com/firm-capacity-afterlight/#story/01) to read Lan’s night in fifteen scenes, including three **Coming soon** story previews. Arrow keys move between shots. The timestamps indicate story order. **Enter scene** travels to a playable location. It does not skip the watch or make decisions for Lan.
 
 At the repair shop, press **E** beside the red petrol moped or the green electric scooter. Use W to accelerate, S to brake and reverse, A and D to steer, Shift for speed and Space to stop. V switches views. Park with E before entering a shop. The bikes are for the main lane and market. The side shutter opens onto Nine Floors. The two openings west of the print shop lead into Hẻm Mái.
 
@@ -37,7 +43,7 @@ Choose **Character** to rotate Lan’s model, preview Walk and Run or inspect ni
 
 Press V in the district to switch between first and third person. H hides the HUD.
 
-Saigon, 2039. Walk Lan’s district with WASD. Drag to look. E interacts, M opens locations, G advances the grid watch and O opens Hẻm OS. Press N for the night shift, L for the radio and B for takeaway. Use P to check the landing, shop and alley, or lock the apartment and garage. Use Performance quality on slower machines.
+Saigon, 2088. Walk Lan’s district with WASD. Drag to look. E interacts, M opens locations, G advances the grid watch and O opens Hẻm OS. Press N for the night shift, L for the radio and B for takeaway. Use P to check the landing, shop and alley, or lock the apartment and garage. Use Performance quality on slower machines.
 
 This repository contains the published game build. It includes original procedural music and three shorts. The economy, outages, care readings and network operations are fictional. Market observations and optional weather depend on public data services.
 
