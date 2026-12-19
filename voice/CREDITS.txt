@@ -1,0 +1,12 @@
+Afterlight • Hẻm 12 and Two Knocks
+Original dialogue for the game, adapted from Firm Capacity by David T Phung (CC BY-NC 4.0).
+https://creativecommons.org/licenses/by-nc/4.0/
+
+Vietnamese lines are synthetic. Rendered in Piper with vi_VN-vais1000-medium.
+Voice card and contributors
+https://huggingface.co/rhasspy/piper-voices/blob/main/vi/vi_VN/vais1000/medium/MODEL_CARD
+VAIS-1000 Vietnamese speech synthesis corpus, CC BY 4.0
+https://ieee-dataport.org/documents/vais-1000-vietnamese-speech-synthesis-corpus
+https://creativecommons.org/licenses/by/4.0/
+Character edits include timing, pitch, formant shifts, dynamics and filtering.
+No model weights or training recordings are distributed with this game.
