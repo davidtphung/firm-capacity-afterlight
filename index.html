@@ -18,7 +18,7 @@
       <button id="cast">Character</button>
       <button id="films">Films</button><button id="labEntry">BCI Lab</button>
     </nav>
-    <div class="quickopts">
+    <div class="quickopts"><a href="https://afterlight.contactdavidtphung.workers.dev/" style="display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#09101599;border:1px solid #e5fbff42;color:#f3ffff" title="Email sign-in" aria-label="Email sign-in"><svg viewBox="0 0 24 24"><path d="M14 4h6v16h-6M3 12h13m-5-5 5 5-5 5"/></svg></a>
       <button id="fullView" title="Full screen" aria-label="Full screen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
       <button id="options" title="Settings" aria-label="Settings"><svg viewBox="0 0 24 24"><path d="M3 7h7m4 0h7M3 17h10m4 0h4M10 4v6m5 4v6"/><circle cx="10" cy="7" r="2.6"/><circle cx="15" cy="17" r="2.6"/></svg></button>
     </div>
@@ -46,6 +46,7 @@
       <button id="launch"><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.3q0-1.7 1.5-.9l13 7.7q1.3.9 0 1.8l-13 7.7q-1.5.8-1.5-.9z"/></svg><span>Play game</span></button>
       <button id="film"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.2"/><path d="M10 8.5 16 12l-6 3.5z" fill="currentColor" stroke="none"/></svg>Watch film</button>
     </div>
+    <div class="byline" style="margin-top:17px;font:12px system-ui;letter-spacing:.06em;color:#c4d5d4"><strong style="font-weight:800">NLT143 RESEARCH</strong> &nbsp;·&nbsp; <a href="https://x.com/davidtphung" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;text-underline-offset:3px">@davidtphung</a></div>
     <div id="preparing" hidden>
       <div role="status"><span id="phase">Connecting to Hẻm 12</span><span id="tasks">0 / 10</span>
       <progress id="work" value="0" max="10" aria-label="Completed loading steps"></progress></div>
@@ -94,6 +95,6 @@
   <small>HẺM 12 &nbsp; / &nbsp; 12B &nbsp; · &nbsp; <span id="monitorTime"></span></small>
 </div>
 <aside id="sheet" hidden><button class="close" id="back">Close &nbsp; ×</button><div id="page"></div></aside>
-<dialog id="cinema"><button class="close" id="endFilm">Close &nbsp; ×</button><video id="movie" preload="none" controls playsinline src="./Last-Light.mp4"></video></dialog>
+<dialog id="cinema"><button class="close" id="endFilm">Close &nbsp; ×</button><video id="movie" preload="none" controls controlslist="nodownload" playsinline src="./Last-Light.mp4"></video></dialog>
 <div id="fail" hidden></div>
 </main></body></html>
