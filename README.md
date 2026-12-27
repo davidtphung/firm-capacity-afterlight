@@ -21,6 +21,7 @@ This build starts without an account. Choose High for everyday play, or Performa
 | Open the lift map or change the next exit | **K** or **Map → Electric skyway** |
 | Steer, accelerate and brake | **A / D**, **W**, **S** or **Space** |
 | Switch between cruise and manual control | **E** or the hand button |
+| Look around on the skyway | Drag the view or use the right stick. Release to recenter. |
 | Change perspective or switch to night | **V** for view, **N** for night |
 
 Take lift 02 to see the traders in Hẻm Đông or lift 04 for hardware at Chợ Đen. On foot, open **M** for Cô Sen’s food stall at 19, the night stalls at 37 or Tầng Số at 04. At night, use stop 36 to ask DJ An for a track.
