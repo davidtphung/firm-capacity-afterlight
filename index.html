@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#0c1110"><meta name="description" content="Saigon, 2088. Play Lan Nguyễn in Inherited Memory, a cyber-noir action RPG."><meta property="og:image" content="https://sere.davidtphung.com/firm-capacity-afterlight/cover/lan.webp"><title>Inherited Memory · Saigon 2088</title><link rel="manifest" href="./inherited-memory.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="icon" href="./icon192.png"><link rel="apple-touch-icon" href="./icon192.png">  <script type="module" crossorigin src="./assets/index-e65uq0FM.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/geometry-iZZpXL4n.js">
-  <link rel="modulepreload" crossorigin href="./assets/webgl--ffDDW16.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-NGNLtyVo.css">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#0c1110"><meta name="description" content="Saigon, 2088. Play Lan Nguyễn in Inherited Memory, a cyber-noir action RPG."><meta property="og:image" content="https://sere.davidtphung.com/firm-capacity-afterlight/cover/lan.webp"><title>Inherited Memory · Saigon 2088</title><link rel="manifest" href="./inherited-memory.webmanifest"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="icon" href="./icon192.png"><link rel="apple-touch-icon" href="./icon192.png">  <script type="module" crossorigin src="./assets/index-Cu1KETGu.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/geometry-C22-t_jF.js">
+  <link rel="modulepreload" crossorigin href="./assets/webgl-CuduWgN_.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-Cf5zvt9O.css">
 </head>
 <body>
 <main id="app" data-mode="menu">
@@ -11,9 +11,9 @@
   <img class="poster" src="./cover/lan.webp" alt="" fetchpriority="high">
   <div class="shade"></div>
   <div class="toprail">
-    <div class="wordmark"><svg viewBox="0 0 48 42" aria-hidden="true"><path fill="currentColor" d="M0 11 20 0h9L8 13v15l12 7 12-7v-8l7-4v16L20 42 0 31zM13 16 37 2l7 4-24 14v7l-7-4zm12 5 22-13v7L25 28z"/></svg><span>IT’S A GPU WORLD</span></div>
+    <button class="wordmark" id="overview" aria-label="Overview · It’s a GPU World"><span>IT’S A GPU WORLD</span></button>
     <nav aria-label="Explore">
-      <button aria-current="page" id="overview">Overview</button>
+      <button id="signals" aria-haspopup="dialog"><i></i>Signals</button>
       <button id="about">Story</button>
       <button id="cast">Character</button>
       <button id="films">Films</button><button id="labEntry">BCI Lab</button>
@@ -27,12 +27,7 @@
   <div class="hero">
     <div class="super"><i></i>SAIGON <span>/</span> 2088</div>
     <h1 aria-label="Inherited Memory">
-      <svg class="mast" viewBox="0 0 600 166" aria-hidden="true">
-       <g font-family="Arial Black, Helvetica Neue, Arial, sans-serif" font-weight="1000" font-size="106" letter-spacing="-5" fill="currentColor" transform="translate(17 0) skewX(-7)">
-        <text y="78" textLength="568" lengthAdjust="spacingAndGlyphs"><tspan class="ai">I</tspan>NHERITED</text>
-        <text y="161" textLength="568" lengthAdjust="spacingAndGlyphs"><tspan class="ai">M</tspan>EMORY</text>
-       </g>
-      </svg>
+      <svg class="mast" aria-hidden="true" data-ident="title" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-label="Inherited Memory" fill-rule="evenodd" stroke-linejoin="round" stroke-linecap="round"><defs><linearGradient id="mast-0" x1="0" x2="0" y1="0" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#99ffeb"/><stop offset="1" stop-color="#31ebd4"/></linearGradient><linearGradient id="mast-1" x1="0" x2="0" y1="0" y2="100" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fffdf6"/><stop offset="1" stop-color="#ffe9d1"/></linearGradient></defs><path d="M0 0H32V100H0Z" stroke="none" fill="url(#mast-0)" transform="matrix(1.138 0 -0.196 1.4 55.6 3)"/><path d="M0 0H32L75 53V0H106V100H74L31 47V100H0Z" stroke="none" fill="url(#mast-1)" transform="matrix(1.138 0 -0.196 1.4 98.163 3)"/><path d="M0 0H29V37H77V0H106V100H77V63H29V100H0Z" stroke="none" fill="url(#mast-1)" transform="matrix(1.138 0 -0.196 1.4 224.943 3)"/><path d="M0 0H95L85 24H30V39H80V60H30V76H95L85 100H0Z" stroke="none" fill="url(#mast-1)" transform="matrix(1.138 0 -0.196 1.4 351.722 3)"/><path d="M0 0H69Q103 0 103 33V36Q103 59 82 66L109 100H72L49 68H31V100H0ZM31 25V45H61Q72 45 72 35Q72 25 61 25Z" stroke="none" fill="url(#mast-1)" transform="matrix(1.138 0 -0.196 1.4 465.983 3)"/><path d="M0 0H32V100H0Z" stroke="none" fill="url(#mast-1)" transform="matrix(1.138 0 -0.196 1.4 596.177 3)"/><path d="M0 0H102V27H66V100H35V27H0Z" stroke="none" fill="url(#mast-1)" transform="matrix(1.138 0 -0.196 1.4 638.74 3)"/><path d="M0 0H95L85 24H30V39H80V60H30V76H95L85 100H0Z" stroke="none" fill="url(#mast-1)" transform="matrix(1.138 0 -0.196 1.4 760.967 3)"/><path d="M0 0H77L107 30V70L77 100H0ZM32 24V76H61L75 62V38L61 24Z" stroke="none" fill="url(#mast-1)" transform="matrix(1.138 0 -0.196 1.4 875.228 3)"/><path d="M0 0H32L58 33L84 0H116V100H86V43L58 77L30 43V100H0Z" stroke="none" fill="url(#mast-0)" transform="matrix(1.376 0 -0.197 1.41 19.74 154)"/><path d="M0 0H95L85 24H30V39H80V60H30V76H95L85 100H0Z" stroke="none" fill="url(#mast-1)" transform="matrix(1.376 0 -0.197 1.41 186.8 154)"/><path d="M0 0H32L58 33L84 0H116V100H86V43L58 77L30 43V100H0Z" stroke="none" fill="url(#mast-1)" transform="matrix(1.376 0 -0.197 1.41 324.961 154)"/><path d="M23 0H86L109 23V77L86 100H23L0 77V23ZM39 26L31 34V66L39 74H70L78 66V34L70 26Z" stroke="none" fill="url(#mast-1)" transform="matrix(1.376 0 -0.197 1.41 492.021 154)"/><path d="M0 0H69Q103 0 103 33V36Q103 59 82 66L109 100H72L49 68H31V100H0ZM31 25V45H61Q72 45 72 35Q72 25 61 25Z" stroke="none" fill="url(#mast-1)" transform="matrix(1.376 0 -0.197 1.41 649.448 154)"/><path d="M0 0H36L56 36L77 0H112L72 61V100H40V61Z" stroke="none" fill="url(#mast-1)" transform="matrix(1.376 0 -0.197 1.41 806.876 154)"/></svg>
     </h1>
     <p>Your mother’s voice travels on the line<br> DANCO X just ordered you to cut.</p>
     <div class="playrow">
@@ -61,12 +56,14 @@
       <button id="nextSong" aria-label="Next track" title="Next track"><svg viewBox="0 0 24 24"><path d="m6 6 9 6-9 6z" fill="currentColor"/><path d="M18 6v12"/></svg></button>
     </div>
   </div>
-  <div hidden><button id="liftGate" disabled></button><button id="start" disabled></button><button id="home" disabled></button><button id="after" disabled></button><button id="tapeGate" disabled></button><button id="westGate" disabled></button><button id="locations" disabled></button></div>
+  <div hidden><button id="signalGate" disabled></button><button id="liftGate" disabled></button><button id="start" disabled></button><button id="home" disabled></button><button id="after" disabled></button><button id="tapeGate" disabled></button><button id="westGate" disabled></button><button id="locations" disabled></button></div>
 </section>
+<dialog id="signalsRoom" aria-label="Tín hiệu · Saigon signals"></dialog>
 <dialog id="screenings" aria-labelledby="filmsTitle">
  <button class="dismiss" aria-label="Close films">×</button>
  <div class="brow">INHERITED MEMORY &nbsp; / &nbsp; CINEMA</div><h2 id="filmsTitle">Short films</h2>
  <button id="light"><img src="./cover/last.webp" alt=""><b>Last Light<small>01:00</small></b>▶</button>
+ <button id="signalFilm"><span class="tubePreview" aria-hidden="true"></span><b>Signals<small>00:58 · Phản Hồi</small></b>▶</button>
  <button id="tour"><img src="./cover/home.webp" alt=""><b>Upstairs<small>00:28</small></b>▶</button>
  <button id="relayFilm"><img src="./cover/relay.webp" alt=""><b>Fallback<small>00:32</small></b>▶</button>
  <p>A cyber-noir action RPG based on <em>Firm Capacity</em> by David T Phung.</p>
