@@ -12,6 +12,12 @@
 
 This build starts without an account. Choose High for everyday play, or Performance to reduce memory use. Adaptive resolution is enabled by default. Discovered addresses are saved in this browser. Story decisions apply to the current watch.
 
+## Dinner and a place to sleep
+
+Go to **M → 19 · Quán Cô Sen**. Face the counter, press **E** or tap the hand and order phở bò for 8 EC. Choose **Eat** to see Lan use the chopsticks or pack it for later. Tap the EC balance to open the bag. Each meal restores food and energy once, even if you skip the animation.
+
+At **M → 00 · Nhà Lan**, press **P** or tap **12B** inside the apartment. Choose **Sleep or power nap**. A 20-minute nap restores up to 35 energy and reduces fatigue by up to 35. A full sleep locks the door and restores energy and endurance, clearing fatigue. Lan wakes at 22:25 or 06:25. The grid watch waits for your next decision.
+
 ## Electric skyway
 
 [Ride the skyway](https://sere.davidtphung.com/firm-capacity-afterlight/?skyway) above Saigon. Choose an e-bike or scooter, pick one of nine lifts and select **Ride**. Pick the departure lift for a complete loop. Lifts and shared bikes are free.
@@ -30,7 +36,9 @@ Take lift 02 to see the traders in Hẻm Đông or lift 04 for hardware at Chợ
 
 [Open the storyboard](https://sere.davidtphung.com/firm-capacity-afterlight/#story/01) to read Lan’s night in fifteen scenes, including three **Coming soon** story previews. Arrow keys move between shots. The timestamps indicate story order. **Enter scene** travels to a playable location. It does not skip the watch or make decisions for Lan.
 
-At the repair shop, press **E** beside the red petrol moped or the green electric scooter. Use W to accelerate, S to brake and reverse, A and D to steer, Shift for speed and Space to stop. V switches views. Park with E before entering a shop. The bikes are for the main lane and market. The side shutter opens onto Nine Floors. The two openings west of the print shop lead into Hẻm Mái.
+At the repair shop, press **E** beside the red petrol moped or the green electric scooter. Use W to accelerate, S to brake and reverse, A and D to steer, Shift for speed and Space to stop. V switches views. Park with E before entering a shop. Open **M → Street guide** to choose a destination on foot or by bike. To leave Hẻm 12, face Chú Tư’s shop and turn left inside. Go through the side shutter into Chín Tầng. Ride east toward Hẻm Đông and Chợ Đen, or head past ONLINE and under the arch for Hẻm Mái and Bàn Cờ.
+
+At night, stop at each shutter and press **E** or tap the hand to use Lan’s wrist tag. The optional **Steering assist** follows the route at low speed while you hold forward. Steer to take over and release forward to slow down.
 
 Press **M** and choose a stop. Aim at the counter and press **E**.
 
