@@ -12,6 +12,19 @@
 
 This build starts without an account. Choose High for everyday play, or Performance to reduce memory use. Adaptive resolution is enabled by default. Discovered addresses are saved in this browser. Story decisions apply to the current watch.
 
+## Electric skyway
+
+[Ride the skyway](https://sere.davidtphung.com/firm-capacity-afterlight/?skyway) above Saigon. Choose an e-bike or scooter, pick one of nine lifts and select **Ride**. Pick the departure lift for a complete loop. Lifts and shared bikes are free.
+
+| Action | Control |
+| --- | --- |
+| Open the lift map or change the next exit | **K** or **Map → Electric skyway** |
+| Steer, accelerate and brake | **A / D**, **W**, **S** or **Space** |
+| Switch between cruise and manual control | **E** or the hand button |
+| Change perspective or switch to night | **V** for view, **N** for night |
+
+Take lift 02 to see the traders in Hẻm Đông or lift 04 for hardware at Chợ Đen. On foot, open **M** for Cô Sen’s food stall at 19, the night stalls at 37 or Tầng Số at 04. At night, use stop 36 to ask DJ An for a track.
+
 ## Nine Floors
 
 [Open the storyboard](https://sere.davidtphung.com/firm-capacity-afterlight/#story/01) to read Lan’s night in fifteen scenes, including three **Coming soon** story previews. Arrow keys move between shots. The timestamps indicate story order. **Enter scene** travels to a playable location. It does not skip the watch or make decisions for Lan.
